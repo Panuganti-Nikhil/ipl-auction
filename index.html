@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPL Auction Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <h1>IPL Auction Premium</h1>
+      <p>Luxury-style IPL auction simulator with a 320-player pool.</p>
+    </header>
+
+    <section class="auction-layout">
+      <article class="card spotlight">
+        <h2>On The Block</h2>
+        <h3 id="playerName"></h3>
+        <p id="playerMeta"></p>
+        <p class="rating" id="playerRating"></p>
+        <div class="bid-box">
+          <span>Current Bid</span>
+          <strong id="currentBid"></strong>
+        </div>
+        <div class="controls-row">
+          <select id="teamSelect"></select>
+          <button id="raiseBtn">+ Raise Bid</button>
+          <button class="secondary" id="skipBtn">Unsold</button>
+          <button class="primary" id="sellBtn">Sell Player</button>
+        </div>
+      </article>
+
+      <article class="card budgets">
+        <h2>Team Wallets</h2>
+        <div class="team-grid" id="teamGrid"></div>
+      </article>
+    </section>
+
+    <section class="card marketplace">
+      <div class="toolbar">
+        <h2 id="poolCount"></h2>
+        <input id="searchInput" placeholder="Search players" />
+        <select id="roleFilter">
+          <option value="All">All Roles</option>
+          <option value="Batsman">Batsman</option>
+          <option value="Bowler">Bowler</option>
+          <option value="All-rounder">All-rounder</option>
+          <option value="Wicketkeeper">Wicketkeeper</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Role</th><th>Country</th><th>Base</th><th>Status</th></tr>
+          </thead>
+          <tbody id="playerTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card sold-summary">
+      <h2 id="soldCount"></h2>
+      <p id="totalSpend"></p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
