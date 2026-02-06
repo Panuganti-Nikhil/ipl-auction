@@ -1,0 +1,20 @@
+:root {font-family: Inter, system-ui, sans-serif; color: #fff; background: radial-gradient(circle at top, #2b1d5d, #0d1028 45%, #050711);} 
+*{box-sizing:border-box}
+body{margin:0}
+.app-shell{max-width:1280px;margin:0 auto;padding:28px}
+.hero{margin-bottom:20px;padding:26px;border-radius:16px;background:linear-gradient(120deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(12px)}
+.hero h1{margin:0 0 8px;font-size:2rem}.hero p{margin:0;opacity:.85}
+.auction-layout{display:grid;grid-template-columns:1.7fr 1fr;gap:16px}
+.card{border-radius:16px;background:rgba(11,17,41,.7);border:1px solid rgba(255,255,255,.1);padding:18px;margin-bottom:16px}
+.spotlight h3{font-size:1.8rem;margin:6px 0}.rating{color:#6ce6ff}
+.bid-box{margin:14px 0;display:inline-flex;gap:14px;align-items:center;padding:10px 14px;border-radius:10px;background:rgba(108,230,255,.12)}
+.controls-row{display:flex;flex-wrap:wrap;gap:10px}
+button,select,input{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:10px 12px}
+button.primary{background:linear-gradient(120deg,#5fddff,#4f7dff);color:#08122f;font-weight:700}button.secondary{background:rgba(255,70,70,.2)}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.team-pill{border:1px solid;border-radius:12px;padding:8px 10px;display:flex;justify-content:space-between}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.table-wrap{max-height:380px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:10px;border-bottom:1px solid rgba(255,255,255,.1)}
+tr.sold{background:rgba(95,221,255,.1)}
+@media (max-width:900px){.auction-layout{grid-template-columns:1fr}}
